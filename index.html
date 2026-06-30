@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindMap Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+    <h1>MindMap Studio</h1>
+    <button onclick="logout()">Logout</button>
+</div>
+
+    <div class="dashboard">
+        <h3 id="total">Total Tasks: 0</h3>
+        <h3 id="pending">Pending: 0</h3>
+        <h3 id="completed">Completed: 0</h3>
+    </div>
+
+    <div class="board">
+        <div class="column" ondragover="allowDrop(event)" ondrop="dropTask(event)">
+            <h2>To Do</h2>
+        </div>
+
+        <div class="column" ondragover="allowDrop(event)" ondrop="dropTask(event)">
+            <h2>Doing</h2>
+        </div>
+
+        <div class="column" ondragover="allowDrop(event)" ondrop="dropTask(event)">
+            <h2>Done</h2>
+        </div>
+    </div>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add Task</button>
+    <div class="brainstorm">
+    <h2>Brainstorm Ideas</h2>
+    <textarea placeholder="Write your ideas here..."></textarea>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
